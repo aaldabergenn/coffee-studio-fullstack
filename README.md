@@ -70,4 +70,4 @@ A look at the Coffee Studio interface, from browsing drinks and desserts to revi
 
 This is a student/portfolio project, not a production payment service. Payment processing is not integrated, and production systems should validate item prices on the server. Product images may need rights review before commercial reuse.
 
-**Author:** Assel Aldabergen — Astana IT University, Computer Science
+**Author:** Assel Aldabergen - Astana IT University, Computer Science
